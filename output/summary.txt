@@ -1,0 +1,7 @@
+FASTA PROCESSING SUMMARY
+========================
+
+Total Sequences : 2
+Valid Sequences : 2
+Invalid Sequences : 0
+Average GC Content : 47.65 %
